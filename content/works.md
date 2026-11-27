@@ -79,7 +79,7 @@ An investigation of how interactions among differentiated agents produce collect
 
 Research subjects include biological symbiosis, functional complementarity, communication, intermediation, distributed intelligence, coordination topology, collective capability and failure containment.
 
-Publication status: Forthcoming.
+Publication status: [Available as a working paper](https://franklinianworks.github.io/editions/the-science-of-cooperation/).
 
 ## VIII. The Way of Reality
 

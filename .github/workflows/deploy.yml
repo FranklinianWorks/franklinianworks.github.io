@@ -36,6 +36,7 @@ jobs:
       - name: Build website
         run: |
           npx quartz build
+          python3 publication/install.py public
           cp -- googlea8cda0639011c474.html public/googlea8cda0639011c474.html
           cmp -- googlea8cda0639011c474.html public/googlea8cda0639011c474.html
 

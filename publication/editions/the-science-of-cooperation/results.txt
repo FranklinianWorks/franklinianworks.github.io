@@ -1,0 +1,8 @@
+Mean coordination costs:
+Direct 5 5.0
+Central 7/2 3.5
+Binary 857/256 3.34765625
+Partitioned 421/128 3.2890625
+Optimal architecture classes: Counter({'central': 738, 'direct': 166, 'intermediate': 120})
+Overhead sensitivity: {0: 120, 1: 120}
+Mean intermediary failure exposure: {'central': 5.0, 'partitioned': 4.5703125}

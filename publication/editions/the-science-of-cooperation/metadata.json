@@ -1,0 +1,82 @@
+{
+  "author": "Franklin",
+  "canonical_url": "https://franklinianworks.github.io/editions/the-science-of-cooperation/",
+  "complete_bibliographic_verification": "PENDING",
+  "computational_reproduction": "PASS",
+  "edition": "1.0",
+  "figures": "RECONSTRUCTED_FROM_MANUSCRIPT",
+  "files": {
+    "figures/figure-1.svg": {
+      "bytes": 2827,
+      "sha256": "114045b2e03aeebc5935f8f80412ade55ae880be936f2197b5d174e4ae7d8cb9"
+    },
+    "figures/figure-2.svg": {
+      "bytes": 2766,
+      "sha256": "662899523142d1562213eee21d4eb041dc1b499c0898f6df9918ce934c162dfa"
+    },
+    "index.html": {
+      "bytes": 273764,
+      "sha256": "14fc3478af7f61c0a2dd358e50dadc0c4fe9bc80ceee3f2abfc2ef080babab7a"
+    },
+    "qualification.py": {
+      "bytes": 3343,
+      "sha256": "160e70186fbf79fd8e4bc0e2624b4d6c34c25cf4536eb2e965fb90a74007e5cd"
+    },
+    "results.txt": {
+      "bytes": 328,
+      "sha256": "f74b1916c50280fcd0973e4be65b035a277dc2d89bf30481ca64ff5e264d2f89"
+    },
+    "work.md": {
+      "bytes": 144546,
+      "sha256": "329699ac0cdee53bcb77240ffb226f238f46e15692527411e65ba139e65c2bbd"
+    }
+  },
+  "language": "en",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "mathematical_representation": {
+    "literal_expressions_recovered": 30,
+    "native_expressions_preserved": 204,
+    "recovered_display_expressions": 25,
+    "recovered_inline_expressions": 5,
+    "rendered_total": 234,
+    "residual_literal_math": {
+      "display": 0,
+      "environments": 0,
+      "inline": 0
+    },
+    "source_comparison": "PASS"
+  },
+  "peer_review": "NOT_ESTABLISHED",
+  "publication_type": "Working paper",
+  "rendering_method": "standard",
+  "research_authorship": {
+    "ai_assistance": [
+      {
+        "contributions": [
+          "scientific exploration",
+          "conceptual development",
+          "manuscript construction",
+          "mathematical investigation",
+          "computational investigation",
+          "criticism and editorial review",
+          "technical publication qualification"
+        ],
+        "provider": "OpenAI",
+        "system": "ChatGPT"
+      }
+    ],
+    "ai_assisted_review": true,
+    "authorial_identity": "Franklin",
+    "independent_human_peer_review": "NOT_ESTABLISHED",
+    "research_model": "Independent human-directed research"
+  },
+  "rights_scope": "Original material and controlled rights only",
+  "semantic_fidelity": "NOT_FULLY_VALIDATED",
+  "structural_rendering": "PASS",
+  "subtitle": "Intermediation, Collective Capability, and Symbiotic Development",
+  "title": "The Science of Cooperation",
+  "type": "scientific-working-paper",
+  "work_id": "the-science-of-cooperation",
+  "work_number": 7
+}
