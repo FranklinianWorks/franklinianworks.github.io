@@ -34,7 +34,10 @@ jobs:
         run: npx quartz plugin install
 
       - name: Build website
-        run: npx quartz build
+        run: |
+          npx quartz build
+          cp -- googlea8cda0639011c474.html public/googlea8cda0639011c474.html
+          cmp -- googlea8cda0639011c474.html public/googlea8cda0639011c474.html
 
       - name: Upload website
         uses: actions/upload-pages-artifact@v3
