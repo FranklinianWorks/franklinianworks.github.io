@@ -1,0 +1,20 @@
+Internal observations: 0 
+Evidence groups: 42 
+Mechanism counts: Counter({42: 42}) 
+Outcome counts: Counter({7: 42}) 
+Optimal accuracy: 0.14285714285714285 
+
+Internal observations: 1 
+Evidence groups: 294 
+Mechanism counts: Counter({6: 294}) 
+Outcome counts: Counter({6: 294}) 
+Optimal accuracy: 0.16666666666666666 
+
+Internal observations: 2 
+Evidence groups: 1764 
+Mechanism counts: Counter({1: 1764}) 
+Outcome counts: Counter({1: 1764}) 
+Optimal accuracy: 1.0 
+
+Corruptions: 31752
+Detected: 31752

@@ -1,0 +1,36 @@
+{
+  "figure": 6,
+  "title": "Information gain and resource efficiency",
+  "source": "Section 8.5; four equally probable hypotheses and costs 4, 1, 1.",
+  "x": [
+    0,
+    1,
+    2
+  ],
+  "series": {
+    "Information gain (bits)": [
+      2,
+      1,
+      0.8112781244591328
+    ],
+    "Bits per cost unit": [
+      0.5,
+      1,
+      0.8112781244591328
+    ]
+  },
+  "xlabel": "Experiment",
+  "ylabel": "Information or information efficiency",
+  "ymin": 0,
+  "ymax": 2,
+  "xticks": [
+    0,
+    1,
+    2
+  ],
+  "labels": [
+    "A",
+    "B",
+    "C"
+  ]
+}

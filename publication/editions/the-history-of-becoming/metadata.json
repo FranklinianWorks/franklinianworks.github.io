@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "slug": "the-history-of-becoming",
+  "work_number": 5,
+  "title": "The History of Becoming",
+  "subtitle": "Cosmic, Geological, Biological, and Technological Evolution",
+  "author": "Franklin",
+  "version": "1.0",
+  "canonical_url": "https://franklinianworks.github.io/editions/the-history-of-becoming/",
+  "license": "CC0-1.0",
+  "license_scope": "Original rights-controlled material; third-party material excluded.",
+  "research_authorship": {
+    "authorial_identity": "Franklin",
+    "research_model": "Independent human-directed research",
+    "ai_assistance": {
+      "system": "ChatGPT",
+      "provider": "OpenAI"
+    },
+    "independent_human_peer_review": "NOT_ESTABLISHED"
+  },
+  "mathematical_expressions": 381,
+  "tables": 65,
+  "embedded_images": 0,
+  "code_blocks": 0,
+  "computational_reproduction": "NOT_APPLICABLE_TO_EMBEDDED_CODE",
+  "qualification_scope": "Original geological and paleontological illustrations were not available in the preserved manuscript. No replacement empirical imagery has been fabricated.",
+  "provisional_unavailable_figures": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "claim_level_reconciliation": "PENDING",
+  "semantic_fidelity": "NOT_FULLY_VALIDATED",
+  "files": {
+    "index.html": {
+      "sha256": "ab63c11a9b7efcd231e12113ba6d025934cd4006c6de06c1f31805e4da16028d",
+      "bytes": 505722
+    },
+    "work.md": {
+      "sha256": "2bdf3e02432d5ad7338ea1c9631700b97b83c3c4eadac52735c9eb879c440a6d",
+      "bytes": 320573
+    }
+  },
+  "work_id": "the-history-of-becoming",
+  "edition": "1.0",
+  "language": "en",
+  "publication_type": "working paper",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "original_embedded_images": 0,
+  "figure_reconstructions": [],
+  "type": "Scientific working paper",
+  "peer_review": "NOT_ESTABLISHED",
+  "rendering_method": "Pandoc HTML5 and MathML",
+  "complete_bibliographic_verification": false,
+  "rights_scope": "Original rights-controlled material; third-party material excluded.",
+  "figures": 0
+}

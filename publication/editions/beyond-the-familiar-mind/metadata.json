@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "beyond-the-familiar-mind",
+  "work_number": 4,
+  "title": "Beyond the Familiar Mind",
+  "subtitle": "The Diversity, Organization, and Future of Intelligence",
+  "author": "Franklin",
+  "version": "1.0",
+  "canonical_url": "https://franklinianworks.github.io/editions/beyond-the-familiar-mind/",
+  "license": "CC0-1.0",
+  "license_scope": "Original rights-controlled material; third-party material excluded.",
+  "research_authorship": {
+    "authorial_identity": "Franklin",
+    "research_model": "Independent human-directed research",
+    "ai_assistance": {
+      "system": "ChatGPT",
+      "provider": "OpenAI"
+    },
+    "independent_human_peer_review": "NOT_ESTABLISHED"
+  },
+  "mathematical_expressions": 244,
+  "tables": 28,
+  "embedded_images": 0,
+  "code_blocks": 1,
+  "computational_reproduction": "EXECUTED",
+  "qualification_scope": "All 65,536 deterministic encoders were evaluated. The balanced frontier point attains 68.75 percent on both objectives and maximizes their minimum. It does not maximize their equally weighted arithmetic mean, which reaches 75 percent.",
+  "provisional_unavailable_figures": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "claim_level_reconciliation": "PENDING",
+  "semantic_fidelity": "NOT_FULLY_VALIDATED",
+  "files": {
+    "index.html": {
+      "sha256": "db6652f52b8179536604124788b5d1de336fdf3c15aaeffc2082ae8ec903ec17",
+      "bytes": 279303
+    },
+    "supplements/encoding-frontier.py": {
+      "sha256": "a79ab96183730a0e444a276b875cbc26fd9c0eb384fa7c9fe0e276c0c0954e2a",
+      "bytes": 2118
+    },
+    "supplements/IV-encoding-results.txt": {
+      "sha256": "1d5d82b5e596fbbf869a209fbef597df5ec1191f7a77ec90aae18b49c1568ff3",
+      "bytes": 216
+    },
+    "work.md": {
+      "sha256": "b9afffa2bc038f10c206ec5e5eaa6c662a9e07a740568b9f6647c2acd8ebeb59",
+      "bytes": 151848
+    }
+  },
+  "work_id": "beyond-the-familiar-mind",
+  "edition": "1.0",
+  "language": "en",
+  "publication_type": "working paper",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "original_embedded_images": 0,
+  "figure_reconstructions": [],
+  "type": "Scientific working paper",
+  "peer_review": "NOT_ESTABLISHED",
+  "rendering_method": "Pandoc HTML5 and MathML",
+  "complete_bibliographic_verification": false,
+  "rights_scope": "Original rights-controlled material; third-party material excluded.",
+  "figures": 0
+}

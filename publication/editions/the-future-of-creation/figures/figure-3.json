@@ -1,0 +1,36 @@
+{
+  "figure": 3,
+  "title": "Nominal and bounded minimum mass",
+  "source": "Section 9; reproduced rectangular beam search. 600 N excluded because bounded feasibility is absent.",
+  "x": [
+    30,
+    60,
+    90,
+    120
+  ],
+  "series": {
+    "Nominal": [
+      10.8,
+      14.040000000000001,
+      16.200000000000003,
+      21.6
+    ],
+    "Bounded": [
+      11.88,
+      14.040000000000001,
+      17.28,
+      24.3
+    ]
+  },
+  "xlabel": "End load (N)",
+  "ylabel": "Reference mass (g)",
+  "ymin": 0,
+  "ymax": 30,
+  "xticks": [
+    30,
+    60,
+    90,
+    120
+  ],
+  "labels": null
+}

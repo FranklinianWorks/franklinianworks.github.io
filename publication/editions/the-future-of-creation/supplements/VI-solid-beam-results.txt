@@ -1,0 +1,37 @@
+Load: 30
+Feasible counts: 209 200
+Nominal section: (4, 10)
+Bounded section: (4, 11)
+Reference mass: 11.88
+Adverse stress: 40.61078622482131
+Adverse displacement: 0.38566748551587193
+
+Load: 60
+Feasible counts: 172 161
+Nominal section: (4, 13)
+Bounded section: (4, 13)
+Reference mass: 14.04
+Adverse stress: 57.82277960526316
+Adverse displacement: 0.4633235545293522
+
+Load: 90
+Feasible counts: 144 136
+Nominal section: (4, 15)
+Bounded section: (4, 16)
+Reference mass: 17.28
+Adverse stress: 56.9240759325007
+Adverse displacement: 0.3695168836903648
+
+Load: 120
+Feasible counts: 121 113
+Nominal section: (5, 16)
+Bounded section: (6, 15)
+Reference mass: 24.3
+Adverse stress: 56.67363542480038
+Adverse displacement: 0.3927486862425529
+
+Load: 600
+Feasible counts: 1 0
+Nominal section: (24, 16)
+Bounded section: None
+

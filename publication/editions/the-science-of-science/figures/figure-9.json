@@ -1,0 +1,37 @@
+{
+  "figure": 9,
+  "title": "Expected identification accuracy",
+  "source": "Section 17.4; reproduced enumeration at reliability 0.90.",
+  "x": [
+    1,
+    2,
+    3
+  ],
+  "series": {
+    "Random": [
+      45.0,
+      56.99999999999999,
+      66.60000000000001
+    ],
+    "Fixed": [
+      45.0,
+      63.0,
+      81.0
+    ],
+    "Adaptive": [
+      45.0,
+      81.0,
+      81.0
+    ]
+  },
+  "xlabel": "Experiment budget",
+  "ylabel": "Correct identification (%)",
+  "ymin": 0,
+  "ymax": 100,
+  "xticks": [
+    1,
+    2,
+    3
+  ],
+  "labels": null
+}

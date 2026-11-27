@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "slug": "the-nature-of-understanding",
+  "work_number": 3,
+  "title": "The Nature of Understanding",
+  "subtitle": "Meaning, Intelligence, and the Comprehension of Organization",
+  "author": "Franklin",
+  "version": "1.0",
+  "canonical_url": "https://franklinianworks.github.io/editions/the-nature-of-understanding/",
+  "license": "CC0-1.0",
+  "license_scope": "Original rights-controlled material; third-party material excluded.",
+  "research_authorship": {
+    "authorial_identity": "Franklin",
+    "research_model": "Independent human-directed research",
+    "ai_assistance": {
+      "system": "ChatGPT",
+      "provider": "OpenAI"
+    },
+    "independent_human_peer_review": "NOT_ESTABLISHED"
+  },
+  "mathematical_expressions": 341,
+  "tables": 25,
+  "embedded_images": 1,
+  "code_blocks": 1,
+  "computational_reproduction": "EXECUTED",
+  "qualification_scope": "The affine mechanism enumeration reproduced 1,764 mechanism pairs and detected all 31,752 stipulated single-position corruptions. These results are bounded to the finite model.",
+  "provisional_unavailable_figures": [
+    1,
+    2
+  ],
+  "claim_level_reconciliation": "PENDING",
+  "semantic_fidelity": "NOT_FULLY_VALIDATED",
+  "files": {
+    "figures/figure-3.json": {
+      "sha256": "da441f74250e8aaa63eeaee5da2f0abbce8ef06808995f4c6e91a5c618f7ed84",
+      "bytes": 479
+    },
+    "figures/figure-3.svg": {
+      "sha256": "047225695561ff1f496fc96139b2a3792459e4fa2e3471dea09dc7ccc2f7c90e",
+      "bytes": 3952
+    },
+    "index.html": {
+      "sha256": "ac8bbe39e1182d2545eaf2396151b05da1e9384f7ade7870dfa5482122b0c84c",
+      "bytes": 297423
+    },
+    "supplements/affine-mechanisms.py": {
+      "sha256": "0a3d0c1546716486fcc77c9863115fae65b31d3b42cf16eb77ddfa02cb33892a",
+      "bytes": 2537
+    },
+    "supplements/III-understanding-results.txt": {
+      "sha256": "af9ea558b50c28ce2c562580b6150e35aadd5edeb3e00dec0b89ffd2625f39fe",
+      "bytes": 520
+    },
+    "work.md": {
+      "sha256": "0c7ef134cb1874024c709b8d84914d698b390d8458dbeddcc6f372885174a41d",
+      "bytes": 145493
+    }
+  },
+  "work_id": "the-nature-of-understanding",
+  "edition": "1.0",
+  "language": "en",
+  "publication_type": "working paper",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "original_embedded_images": 1,
+  "figure_reconstructions": [
+    {
+      "figure": 3,
+      "image": "figures/figure-3.svg",
+      "numerical_specification": "figures/figure-3.json",
+      "provenance": "Section 16.4; exact affine mechanism enumeration.",
+      "method": "ORIGINAL_PROGRAMMATIC_RECONSTRUCTION",
+      "original_graphic_redistributed": false,
+      "third_party_graphic_assets": false,
+      "license_intent": "CC0-1.0 where applicable to rights-controlled material",
+      "caption_mapping": "SOURCE_ASSOCIATION_PASS",
+      "visual_review": "NOT_RECORDED"
+    }
+  ],
+  "type": "Scientific working paper",
+  "peer_review": "NOT_ESTABLISHED",
+  "rendering_method": "Pandoc HTML5 and MathML",
+  "complete_bibliographic_verification": false,
+  "rights_scope": "Original rights-controlled material; third-party material excluded.",
+  "figures": 1
+}

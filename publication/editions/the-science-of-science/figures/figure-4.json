@@ -1,0 +1,41 @@
+{
+  "figure": 4,
+  "title": "Substrate confounding and erosion",
+  "source": "Section 5.3; hypothetical substrate counts and means.",
+  "x": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "series": {
+    "Vegetated": [
+      1,
+      8,
+      7.3,
+      4.5
+    ],
+    "Unvegetated": [
+      2,
+      10,
+      2.8,
+      6
+    ]
+  },
+  "xlabel": "Comparison",
+  "ylabel": "Mean erosion (stipulated units)",
+  "ymin": 0,
+  "ymax": 10,
+  "xticks": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "labels": [
+    "Resistant",
+    "Erodible",
+    "Aggregated",
+    "Standardized"
+  ]
+}

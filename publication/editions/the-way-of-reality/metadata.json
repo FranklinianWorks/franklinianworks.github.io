@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "slug": "the-way-of-reality",
+  "work_number": 8,
+  "title": "The Way of Reality",
+  "subtitle": "Science, Sacredness, Wisdom, and Responsible Existence",
+  "author": "Franklin",
+  "version": "1.0",
+  "canonical_url": "https://franklinianworks.github.io/editions/the-way-of-reality/",
+  "license": "CC0-1.0",
+  "license_scope": "Original rights-controlled material; third-party material excluded.",
+  "research_authorship": {
+    "authorial_identity": "Franklin",
+    "research_model": "Independent human-directed research",
+    "ai_assistance": {
+      "system": "ChatGPT",
+      "provider": "OpenAI"
+    },
+    "independent_human_peer_review": "NOT_ESTABLISHED"
+  },
+  "mathematical_expressions": 66,
+  "tables": 24,
+  "embedded_images": 0,
+  "code_blocks": 0,
+  "computational_reproduction": "NOT_APPLICABLE_TO_EMBEDDED_CODE",
+  "qualification_scope": "Scientific, philosophical and theological claims retain their distinct evidential and interpretive status.",
+  "provisional_unavailable_figures": [],
+  "claim_level_reconciliation": "PENDING",
+  "semantic_fidelity": "NOT_FULLY_VALIDATED",
+  "files": {
+    "index.html": {
+      "sha256": "bd528cc77e230b953a8650c34f26e2fb7c261bb775e47512b3357e50e0a73e3a",
+      "bytes": 214926
+    },
+    "work.md": {
+      "sha256": "b4797f9c3e026d7dcf469affc929aad6765ecda31cbed5eaa0334cd0e24ef797",
+      "bytes": 155517
+    }
+  },
+  "work_id": "the-way-of-reality",
+  "edition": "1.0",
+  "language": "en",
+  "publication_type": "working paper",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "original_embedded_images": 0,
+  "figure_reconstructions": [],
+  "type": "Scientific working paper",
+  "peer_review": "NOT_ESTABLISHED",
+  "rendering_method": "Pandoc HTML5 and MathML",
+  "complete_bibliographic_verification": false,
+  "rights_scope": "Original rights-controlled material; third-party material excluded.",
+  "figures": 0
+}

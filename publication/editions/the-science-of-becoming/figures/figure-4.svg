@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 580" role="img" aria-labelledby="title description">
+<title id="title">Maximum attainable capabilities</title>
+<desc id="description">Section 12; reproduced finite construction enumeration.</desc>
+<rect width="1000" height="580" fill="white"/>
+<text x="500.00" y="35.00" font-family="sans-serif" font-size="24" text-anchor="middle" fill="#18212a" font-weight="bold">Maximum attainable capabilities</text>
+<text x="500.00" y="60.00" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#18212a" >Reconstructed analytical figure</text>
+<line x1="110.00" y1="445.00" x2="940.00" y2="445.00" stroke="#bfc8d0" stroke-width="1"/>
+<text x="98.00" y="450.00" font-family="sans-serif" font-size="15" text-anchor="end" fill="#18212a" >0</text>
+<line x1="110.00" y1="374.00" x2="940.00" y2="374.00" stroke="#bfc8d0" stroke-width="1"/>
+<text x="98.00" y="379.00" font-family="sans-serif" font-size="15" text-anchor="end" fill="#18212a" >1</text>
+<line x1="110.00" y1="303.00" x2="940.00" y2="303.00" stroke="#bfc8d0" stroke-width="1"/>
+<text x="98.00" y="308.00" font-family="sans-serif" font-size="15" text-anchor="end" fill="#18212a" >2</text>
+<line x1="110.00" y1="232.00" x2="940.00" y2="232.00" stroke="#bfc8d0" stroke-width="1"/>
+<text x="98.00" y="237.00" font-family="sans-serif" font-size="15" text-anchor="end" fill="#18212a" >3</text>
+<line x1="110.00" y1="161.00" x2="940.00" y2="161.00" stroke="#bfc8d0" stroke-width="1"/>
+<text x="98.00" y="166.00" font-family="sans-serif" font-size="15" text-anchor="end" fill="#18212a" >4</text>
+<line x1="110.00" y1="90.00" x2="940.00" y2="90.00" stroke="#bfc8d0" stroke-width="1"/>
+<text x="98.00" y="95.00" font-family="sans-serif" font-size="15" text-anchor="end" fill="#18212a" >5</text>
+<line x1="110.00" y1="445.00" x2="110.00" y2="451.00" stroke="#18212a" stroke-width="1"/>
+<text x="110.00" y="471.00" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#18212a" >0</text>
+<line x1="276.00" y1="445.00" x2="276.00" y2="451.00" stroke="#18212a" stroke-width="1"/>
+<text x="276.00" y="471.00" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#18212a" >3</text>
+<line x1="442.00" y1="445.00" x2="442.00" y2="451.00" stroke="#18212a" stroke-width="1"/>
+<text x="442.00" y="471.00" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#18212a" >6</text>
+<line x1="608.00" y1="445.00" x2="608.00" y2="451.00" stroke="#18212a" stroke-width="1"/>
+<text x="608.00" y="471.00" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#18212a" >9</text>
+<line x1="774.00" y1="445.00" x2="774.00" y2="451.00" stroke="#18212a" stroke-width="1"/>
+<text x="774.00" y="471.00" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#18212a" >12</text>
+<line x1="940.00" y1="445.00" x2="940.00" y2="451.00" stroke="#18212a" stroke-width="1"/>
+<text x="940.00" y="471.00" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#18212a" >15</text>
+<line x1="110.00" y1="90.00" x2="110.00" y2="445.00" stroke="#18212a" stroke-width="2"/>
+<line x1="110.00" y1="445.00" x2="940.00" y2="445.00" stroke="#18212a" stroke-width="2"/>
+<text x="525.00" y="503.00" font-family="sans-serif" font-size="16" text-anchor="middle" fill="#18212a" >Resource budget</text>
+<text x="24.00" y="267.00" font-family="sans-serif" font-size="15" text-anchor="middle" fill="#18212a" transform="rotate(-90 24 267)">Operational capabilities</text>
+<polyline points="110.00,445.00 165.33,445.00 220.67,374.00 276.00,374.00 331.33,303.00 386.67,303.00 442.00,232.00 497.33,232.00 552.67,232.00 608.00,232.00 663.33,161.00 718.67,161.00 774.00,161.00 829.33,161.00 884.67,161.00 940.00,90.00" fill="none" stroke="#235c9f" stroke-width="3" stroke-dasharray=""/>
+<circle cx="110.00" cy="445.00" r="5" fill="#235c9f"/>
+<circle cx="165.33" cy="445.00" r="5" fill="#235c9f"/>
+<circle cx="220.67" cy="374.00" r="5" fill="#235c9f"/>
+<circle cx="276.00" cy="374.00" r="5" fill="#235c9f"/>
+<circle cx="331.33" cy="303.00" r="5" fill="#235c9f"/>
+<circle cx="386.67" cy="303.00" r="5" fill="#235c9f"/>
+<circle cx="442.00" cy="232.00" r="5" fill="#235c9f"/>
+<circle cx="497.33" cy="232.00" r="5" fill="#235c9f"/>
+<circle cx="552.67" cy="232.00" r="5" fill="#235c9f"/>
+<circle cx="608.00" cy="232.00" r="5" fill="#235c9f"/>
+<circle cx="663.33" cy="161.00" r="5" fill="#235c9f"/>
+<circle cx="718.67" cy="161.00" r="5" fill="#235c9f"/>
+<circle cx="774.00" cy="161.00" r="5" fill="#235c9f"/>
+<circle cx="829.33" cy="161.00" r="5" fill="#235c9f"/>
+<circle cx="884.67" cy="161.00" r="5" fill="#235c9f"/>
+<circle cx="940.00" cy="90.00" r="5" fill="#235c9f"/>
+<line x1="75.00" y1="547.00" x2="107.00" y2="547.00" stroke="#235c9f" stroke-width="4"/>
+<text x="117.00" y="552.00" font-family="sans-serif" font-size="14" text-anchor="start" fill="#18212a" >Independent</text>
+<polyline points="110.00,445.00 165.33,445.00 220.67,445.00 276.00,374.00 331.33,303.00 386.67,232.00 442.00,161.00 497.33,90.00 552.67,90.00 608.00,90.00 663.33,90.00 718.67,90.00 774.00,90.00 829.33,90.00 884.67,90.00 940.00,90.00" fill="none" stroke="#b05a16" stroke-width="3" stroke-dasharray="8 5"/>
+<circle cx="110.00" cy="445.00" r="5" fill="#b05a16"/>
+<circle cx="165.33" cy="445.00" r="5" fill="#b05a16"/>
+<circle cx="220.67" cy="445.00" r="5" fill="#b05a16"/>
+<circle cx="276.00" cy="374.00" r="5" fill="#b05a16"/>
+<circle cx="331.33" cy="303.00" r="5" fill="#b05a16"/>
+<circle cx="386.67" cy="232.00" r="5" fill="#b05a16"/>
+<circle cx="442.00" cy="161.00" r="5" fill="#b05a16"/>
+<circle cx="497.33" cy="90.00" r="5" fill="#b05a16"/>
+<circle cx="552.67" cy="90.00" r="5" fill="#b05a16"/>
+<circle cx="608.00" cy="90.00" r="5" fill="#b05a16"/>
+<circle cx="663.33" cy="90.00" r="5" fill="#b05a16"/>
+<circle cx="718.67" cy="90.00" r="5" fill="#b05a16"/>
+<circle cx="774.00" cy="90.00" r="5" fill="#b05a16"/>
+<circle cx="829.33" cy="90.00" r="5" fill="#b05a16"/>
+<circle cx="884.67" cy="90.00" r="5" fill="#b05a16"/>
+<circle cx="940.00" cy="90.00" r="5" fill="#b05a16"/>
+<line x1="375.00" y1="547.00" x2="407.00" y2="547.00" stroke="#b05a16" stroke-width="4"/>
+<text x="417.00" y="552.00" font-family="sans-serif" font-size="14" text-anchor="start" fill="#18212a" >Shared</text>
+<polyline points="110.00,445.00 165.33,445.00 220.67,374.00 276.00,374.00 331.33,303.00 386.67,232.00 442.00,161.00 497.33,90.00 552.67,90.00 608.00,90.00 663.33,90.00 718.67,90.00 774.00,90.00 829.33,90.00 884.67,90.00 940.00,90.00" fill="none" stroke="#28734f" stroke-width="3" stroke-dasharray="2 5"/>
+<circle cx="110.00" cy="445.00" r="5" fill="#28734f"/>
+<circle cx="165.33" cy="445.00" r="5" fill="#28734f"/>
+<circle cx="220.67" cy="374.00" r="5" fill="#28734f"/>
+<circle cx="276.00" cy="374.00" r="5" fill="#28734f"/>
+<circle cx="331.33" cy="303.00" r="5" fill="#28734f"/>
+<circle cx="386.67" cy="232.00" r="5" fill="#28734f"/>
+<circle cx="442.00" cy="161.00" r="5" fill="#28734f"/>
+<circle cx="497.33" cy="90.00" r="5" fill="#28734f"/>
+<circle cx="552.67" cy="90.00" r="5" fill="#28734f"/>
+<circle cx="608.00" cy="90.00" r="5" fill="#28734f"/>
+<circle cx="663.33" cy="90.00" r="5" fill="#28734f"/>
+<circle cx="718.67" cy="90.00" r="5" fill="#28734f"/>
+<circle cx="774.00" cy="90.00" r="5" fill="#28734f"/>
+<circle cx="829.33" cy="90.00" r="5" fill="#28734f"/>
+<circle cx="884.67" cy="90.00" r="5" fill="#28734f"/>
+<circle cx="940.00" cy="90.00" r="5" fill="#28734f"/>
+<line x1="675.00" y1="547.00" x2="707.00" y2="547.00" stroke="#28734f" stroke-width="4"/>
+<text x="717.00" y="552.00" font-family="sans-serif" font-size="14" text-anchor="start" fill="#18212a" >Hybrid</text>
+</svg>

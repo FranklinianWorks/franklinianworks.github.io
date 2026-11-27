@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "slug": "the-science-of-becoming",
+  "work_number": 1,
+  "title": "The Science of Becoming",
+  "subtitle": "Organization, Capability, and the Expansion of Possibility",
+  "author": "Franklin",
+  "version": "1.0",
+  "canonical_url": "https://franklinianworks.github.io/editions/the-science-of-becoming/",
+  "license": "CC0-1.0",
+  "license_scope": "Original rights-controlled material; third-party material excluded.",
+  "research_authorship": {
+    "authorial_identity": "Franklin",
+    "research_model": "Independent human-directed research",
+    "ai_assistance": {
+      "system": "ChatGPT",
+      "provider": "OpenAI"
+    },
+    "independent_human_peer_review": "NOT_ESTABLISHED"
+  },
+  "mathematical_expressions": 344,
+  "tables": 22,
+  "embedded_images": 2,
+  "code_blocks": 2,
+  "computational_reproduction": "EXECUTED",
+  "qualification_scope": "The finite construction model reproduced 48 matching configuration-set comparisons. The hypothetical costs and reliability assumptions do not establish external validity.",
+  "provisional_unavailable_figures": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "claim_level_reconciliation": "PENDING",
+  "semantic_fidelity": "NOT_FULLY_VALIDATED",
+  "files": {
+    "figures/figure-4.json": {
+      "sha256": "a770de61a9a1cc53ce702ccb196669ccb6927d3e97db6132d562207db82cf8d0",
+      "bytes": 963
+    },
+    "figures/figure-4.svg": {
+      "sha256": "8ea800896716db6d8f442ef15c502af63bb7b17009bb37b3bd75f3a101276dbe",
+      "bytes": 7677
+    },
+    "figures/figure-6.json": {
+      "sha256": "cb6f0dec2f77803c81b757b3c5a42acc58f6e578161c0769b0e8baffeadc501c",
+      "bytes": 7465
+    },
+    "figures/figure-6.svg": {
+      "sha256": "e1279a2cdd362bafce1d628ca008469a93e2bc29d19eaf935bfe0b5f02d286fa",
+      "bytes": 8660
+    },
+    "index.html": {
+      "sha256": "146d88a9ec9e99dd3191e03e30910269bebfdd53a4a37a74f8596b29f65dee4f",
+      "bytes": 316989
+    },
+    "supplements/construction-model.py": {
+      "sha256": "2f215a1df3b291b20baa88259284a20b66c275891860e3bfe88754dd4fe5f93f",
+      "bytes": 3319
+    },
+    "supplements/enumeration-pseudocode.txt": {
+      "sha256": "00ee3a2f40a62b81d6a56ac8ba0df25e5802277306171994936543617bc29155",
+      "bytes": 652
+    },
+    "supplements/I-construction-results.txt": {
+      "sha256": "bc19da139b0b0705dbec2484d0558dfbe0283bc9fb10b112d08b1b5566e638ee",
+      "bytes": 1229
+    },
+    "work.md": {
+      "sha256": "da8209275878d447250128a2418078aa0911fc4662d3ccd15973bdd1f4be63a1",
+      "bytes": 156449
+    }
+  },
+  "work_id": "the-science-of-becoming",
+  "edition": "1.0",
+  "language": "en",
+  "publication_type": "working paper",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "original_embedded_images": 2,
+  "figure_reconstructions": [
+    {
+      "figure": 4,
+      "image": "figures/figure-4.svg",
+      "numerical_specification": "figures/figure-4.json",
+      "provenance": "Section 12; reproduced finite construction enumeration.",
+      "method": "ORIGINAL_PROGRAMMATIC_RECONSTRUCTION",
+      "original_graphic_redistributed": false,
+      "third_party_graphic_assets": false,
+      "license_intent": "CC0-1.0 where applicable to rights-controlled material",
+      "caption_mapping": "SOURCE_ASSOCIATION_PASS",
+      "visual_review": "NOT_RECORDED"
+    },
+    {
+      "figure": 6,
+      "image": "figures/figure-6.svg",
+      "numerical_specification": "figures/figure-6.json",
+      "provenance": "Section 13.2; independent component survival model.",
+      "method": "ORIGINAL_PROGRAMMATIC_RECONSTRUCTION",
+      "original_graphic_redistributed": false,
+      "third_party_graphic_assets": false,
+      "license_intent": "CC0-1.0 where applicable to rights-controlled material",
+      "caption_mapping": "SOURCE_ASSOCIATION_PASS",
+      "visual_review": "NOT_RECORDED"
+    }
+  ],
+  "type": "Scientific working paper",
+  "peer_review": "NOT_ESTABLISHED",
+  "rendering_method": "Pandoc HTML5 and MathML",
+  "complete_bibliographic_verification": false,
+  "rights_scope": "Original rights-controlled material; third-party material excluded.",
+  "figures": 2
+}

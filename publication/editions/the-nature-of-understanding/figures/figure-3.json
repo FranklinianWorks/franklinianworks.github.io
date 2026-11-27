@@ -1,0 +1,32 @@
+{
+  "figure": 3,
+  "title": "Mechanistic and intervention uncertainty",
+  "source": "Section 16.4; exact affine mechanism enumeration.",
+  "x": [
+    0,
+    1,
+    2
+  ],
+  "series": {
+    "Compatible mechanisms": [
+      42,
+      6,
+      1
+    ],
+    "Intervention outcomes": [
+      7,
+      6,
+      1
+    ]
+  },
+  "xlabel": "Internal observations",
+  "ylabel": "Compatible possibilities",
+  "ymin": 0,
+  "ymax": 45,
+  "xticks": [
+    0,
+    1,
+    2
+  ],
+  "labels": null
+}

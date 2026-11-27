@@ -1,0 +1,12 @@
+Reliability: 0.80 | Budget: 1 | Random: 0.4000 | Fixed: 0.4000 | Adaptive: 0.4000 | Initial experiment: 0
+Reliability: 0.80 | Budget: 2 | Random: 0.4800 | Fixed: 0.5200 | Adaptive: 0.6400 | Initial experiment: 0
+Reliability: 0.80 | Budget: 3 | Random: 0.5547 | Fixed: 0.6400 | Adaptive: 0.6400 | Initial experiment: 0
+Reliability: 0.90 | Budget: 1 | Random: 0.4500 | Fixed: 0.4500 | Adaptive: 0.4500 | Initial experiment: 0
+Reliability: 0.90 | Budget: 2 | Random: 0.5700 | Fixed: 0.6300 | Adaptive: 0.8100 | Initial experiment: 0
+Reliability: 0.90 | Budget: 3 | Random: 0.6660 | Fixed: 0.8100 | Adaptive: 0.8100 | Initial experiment: 0
+Reliability: 0.95 | Budget: 1 | Random: 0.4750 | Fixed: 0.4750 | Adaptive: 0.4750 | Initial experiment: 0
+Reliability: 0.95 | Budget: 2 | Random: 0.6175 | Fixed: 0.6887 | Adaptive: 0.9025 | Initial experiment: 0
+Reliability: 0.95 | Budget: 3 | Random: 0.7220 | Fixed: 0.9025 | Adaptive: 0.9025 | Initial experiment: 0
+Reliability: 1.00 | Budget: 1 | Random: 0.5000 | Fixed: 0.5000 | Adaptive: 0.5000 | Initial experiment: 0
+Reliability: 1.00 | Budget: 2 | Random: 0.6667 | Fixed: 0.7500 | Adaptive: 1.0000 | Initial experiment: 0
+Reliability: 1.00 | Budget: 3 | Random: 0.7778 | Fixed: 1.0000 | Adaptive: 1.0000 | Initial experiment: 0

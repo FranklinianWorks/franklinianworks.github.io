@@ -1,0 +1,17 @@
+Initialize reachable states with the empty configuration.
+
+For each of six construction steps:
+    Retain existing reachable states.
+    For each reachable state:
+        Identify permitted construction mechanisms.
+        For each unconstructed mechanism:
+            Check prerequisites and remaining budget.
+            Add the resulting configuration if admissible.
+
+For each reachable configuration:
+    Determine operational target capabilities.
+    Remove each installed mechanism individually.
+    Recalculate operational capabilities after each removal.
+    Record normal and worst-case retained capabilities.
+
+Remove dominated outcome pairs.

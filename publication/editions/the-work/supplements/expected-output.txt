@@ -1,0 +1,4 @@
+discharge_m3_per_day: 10.0
+advective_flux_g_per_day: 36.0
+flux_weighted_concentration_mg_per_L: 3.6
+area_mean_estimate_g_per_day: 60.0

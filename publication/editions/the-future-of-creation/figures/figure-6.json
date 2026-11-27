@@ -1,0 +1,36 @@
+{
+  "figure": 6,
+  "title": "Solid and hollow minimum mass",
+  "source": "Section 16; reproduced solid and hollow beam enumeration.",
+  "x": [
+    30,
+    60,
+    90,
+    120
+  ],
+  "series": {
+    "Solid": [
+      11.88,
+      14.04,
+      17.28,
+      24.3
+    ],
+    "Hollow": [
+      7.56,
+      9.72,
+      11.88,
+      14.04
+    ]
+  },
+  "xlabel": "End load (N)",
+  "ylabel": "Reference mass (g)",
+  "ymin": 0,
+  "ymax": 30,
+  "xticks": [
+    30,
+    60,
+    90,
+    120
+  ],
+  "labels": null
+}

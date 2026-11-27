@@ -9,7 +9,7 @@ By Franklin
 
 The Franklinian Works comprise nine interconnected investigations. Each examines a distinct aspect of reality, intelligence or developmental capability.
 
-The descriptions below introduce their subjects and investigative objectives. Complete manuscript publication remains forthcoming.
+All nine Works are available as scientific working papers. The editions include machine-readable manuscripts, mathematical representations, scientific tables and computational supplements where applicable. Qualification limits and correction notices are retained within each edition.
 
 ## I. The Science of Becoming
 
@@ -19,7 +19,7 @@ An investigation of organized systems and the transformations through which thei
 
 Research subjects include organization, generativity, capability, reachability, evolvability, invariance, constraints and developmental potential.
 
-Publication status: Forthcoming.
+Publication status: [Available as a working paper](https://franklinianworks.github.io/editions/the-science-of-becoming/).
 
 ## II. The Science of Science
 
@@ -29,7 +29,7 @@ An investigation of science as a system capable of improving its own methods of 
 
 Research subjects include scientific methodology, causal inference, identifiability, metrology, epistemology, experimental design, historical science and metascience.
 
-Publication status: Forthcoming.
+Publication status: [Available as a working paper](https://franklinianworks.github.io/editions/the-science-of-science/).
 
 ## III. The Nature of Understanding
 
@@ -39,7 +39,7 @@ An investigation of understanding as the capacity to recover and employ conseque
 
 Research subjects include semantic grounding, structural cognition, causal representation, abstraction, knowledge transfer and generative cognition.
 
-Publication status: Forthcoming.
+Publication status: [Available as a working paper](https://franklinianworks.github.io/editions/the-nature-of-understanding/).
 
 ## IV. Beyond the Familiar Mind
 
@@ -49,7 +49,7 @@ An investigation of cognitive organization beyond assumptions derived from famil
 
 Research subjects include aphantasia, cognitive diversity, comparative intelligence, cognitive phenomenology, language, memory, interoception and synthetic cognition.
 
-Publication status: Forthcoming.
+Publication status: [Available as a working paper](https://franklinianworks.github.io/editions/beyond-the-familiar-mind/).
 
 ## V. The History of Becoming
 
@@ -59,7 +59,7 @@ An investigation of historical transformations in matter, energy, environments a
 
 Research subjects include cosmic evolution, nucleosynthesis, planetary differentiation, Earth system evolution, abiogenesis, evolutionary innovation and technological development.
 
-Publication status: Forthcoming.
+Publication status: [Available as a working paper](https://franklinianworks.github.io/editions/the-history-of-becoming/).
 
 ## VI. The Future of Creation
 
@@ -69,7 +69,7 @@ An investigation of engineering as the construction of mechanisms capable of rea
 
 Research subjects include engineering science, functional specification, systems engineering, materials science, mechanism composition, parametric design, prototype qualification and scientific instrumentation.
 
-Publication status: Forthcoming.
+Publication status: [Available as a working paper](https://franklinianworks.github.io/editions/the-future-of-creation/).
 
 ## VII. The Science of Cooperation
 
@@ -91,7 +91,7 @@ Research subjects include epistemology, sacredness, faith, freedom of conscience
 
 Philosophical and theological interpretations are distinguished from empirically established scientific conclusions.
 
-Publication status: Forthcoming.
+Publication status: [Available as a working paper](https://franklinianworks.github.io/editions/the-way-of-reality/).
 
 ## IX. The Work
 
@@ -101,7 +101,7 @@ An investigation of the practical organization of continuing scientific, intelle
 
 Research subjects include developmental architecture, executable research, scientific infrastructure, automation, operational continuity, reconstructibility, capability preservation, succession and Future Freedom.
 
-Publication status: Forthcoming.
+Publication status: [Available as a working paper](https://franklinianworks.github.io/editions/the-work/).
 
 ## Publication and correction
 

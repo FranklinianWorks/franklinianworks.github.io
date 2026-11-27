@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "slug": "the-work",
+  "work_number": 9,
+  "title": "The Work",
+  "subtitle": "The Continuing Development of Intelligence, Creation, and Future Freedom",
+  "author": "Franklin",
+  "version": "1.0",
+  "canonical_url": "https://franklinianworks.github.io/editions/the-work/",
+  "license": "CC0-1.0",
+  "license_scope": "Original rights-controlled material; third-party material excluded.",
+  "research_authorship": {
+    "authorial_identity": "Franklin",
+    "research_model": "Independent human-directed research",
+    "ai_assistance": {
+      "system": "ChatGPT",
+      "provider": "OpenAI"
+    },
+    "independent_human_peer_review": "NOT_ESTABLISHED"
+  },
+  "mathematical_expressions": 388,
+  "tables": 55,
+  "embedded_images": 0,
+  "code_blocks": 8,
+  "computational_reproduction": "EXECUTED",
+  "qualification_scope": "Both groundwater implementations passed 648 generated valid-input comparisons. The original rejected four of eight invalid cases; the revised implementation rejected eight. A further extreme-scale test exposed underflow: an exact-reference flux of 1e-200 g/day became zero in the revised floating-point implementation. The original code is retained. Synthetic restoration tests passed under controlled filenames and disposable directories; the restoration example is not a production backup utility.",
+  "provisional_unavailable_figures": [],
+  "claim_level_reconciliation": "PENDING",
+  "semantic_fidelity": "NOT_FULLY_VALIDATED",
+  "files": {
+    "index.html": {
+      "sha256": "96875affe95197d923e57fd7e20dfaa3e9e0ef63ea3527c30aecba57fa9a59ea",
+      "bytes": 483380
+    },
+    "supplements/expected-output.txt": {
+      "sha256": "b76ed51e64519d1d7fb46101d768b3988bcd5eb59d0c2e18c9d03e7ce93f6518",
+      "bytes": 135
+    },
+    "supplements/groundwater-original.py": {
+      "sha256": "175faf8799dc225c590f722345971a3d9f2b331ccda0e46194e32e6fda25ba34",
+      "bytes": 1008
+    },
+    "supplements/groundwater-revised.py": {
+      "sha256": "087bdd2d80a8aa4b98eeaed00e56b0d369074d83ff944e6102198b245bb59893",
+      "bytes": 2174
+    },
+    "supplements/IX-instrument-tests-results.txt": {
+      "sha256": "977e29ab647d4375e2c66885b90995adc7e508c6806b4ab9ce04f1d151ab5b12",
+      "bytes": 601
+    },
+    "supplements/IX-rational-reconstruction-results.txt": {
+      "sha256": "73a10dcbb39a1f21aec391ef0b40cc2a99c0e7e648797f6ade9189a23dbe958b",
+      "bytes": 28
+    },
+    "supplements/nan-example.py": {
+      "sha256": "2038b7e5591373c1f62e452a56bd377ae9f860e5464435d45d7d1e1c09bf0b90",
+      "bytes": 17
+    },
+    "supplements/rational-reconstruction.py": {
+      "sha256": "0e659bc2301ecccb4ed819d0d8c1948d344a10a790825c16b1b5a6d7d2a3fc50",
+      "bytes": 813
+    },
+    "supplements/rational-reference.py": {
+      "sha256": "7f1908add3e4dc9ac4d073321b1117539fe4e37e814aa9a1a2c112fbdc159334",
+      "bytes": 544
+    },
+    "supplements/regions.csv": {
+      "sha256": "4110f3e9da5001a9eaa1a6c79c195cff5390c219f8cd911cfe0fe99315d8da7f",
+      "bytes": 46
+    },
+    "supplements/reproduction-test-harness.txt": {
+      "sha256": "76dcc570af3bc48986ec619bedd0068e121ddc8b86e06e2ae8b12ca1e02d13c3",
+      "bytes": 3702
+    },
+    "supplements/restoration-example.py": {
+      "sha256": "544ca723771feec69d2164e481768597ecd9b8bfc903e4ea2ebeaeefa46eafaf",
+      "bytes": 939
+    },
+    "work.md": {
+      "sha256": "41cd45d43324d3873830ae17f829b5bfa3e28c99e8f4ead11dd924f8fc735ee4",
+      "bytes": 267117
+    }
+  },
+  "work_id": "the-work",
+  "edition": "1.0",
+  "language": "en",
+  "publication_type": "working paper",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "original_embedded_images": 0,
+  "figure_reconstructions": [],
+  "type": "Scientific working paper",
+  "peer_review": "NOT_ESTABLISHED",
+  "rendering_method": "Pandoc HTML5 and MathML",
+  "complete_bibliographic_verification": false,
+  "rights_scope": "Original rights-controlled material; third-party material excluded.",
+  "figures": 0
+}

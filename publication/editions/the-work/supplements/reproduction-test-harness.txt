@@ -1,0 +1,155 @@
+
+from pathlib import Path
+from itertools import product
+from math import isclose
+import hashlib
+import json
+import runpy
+import csv
+import sys
+
+source = Path(sys.argv[1])
+scratch = Path(sys.argv[2])
+
+def load(number):
+    return runpy.run_path(str(
+        source / f"block-{number:02d}.txt"
+    ))
+
+original = load(1)["discharge_flux"]
+revised = load(4)["discharge_flux"]
+reference = load(5)["reference_flux"]
+
+keys = [
+    "discharge_m3_per_day",
+    "advective_flux_g_per_day",
+    "flux_weighted_concentration_mg_per_L",
+    "area_mean_estimate_g_per_day"
+]
+
+with (scratch / "regions.csv").open(newline="") as stream:
+    rows = [
+        tuple(map(float, row))
+        for row in list(csv.reader(stream))[1:]
+    ]
+
+expected = [10.0, 36.0, 3.6, 60.0]
+
+for method in (original, revised):
+    output = method(rows)
+
+    assert all(
+        isclose(output[k], v, rel_tol=1e-12)
+        for k, v in zip(keys, expected)
+    )
+
+print("Groundwater reference quantities: PASS")
+print(json.dumps(revised(rows), indent=2))
+
+candidates = list(product(
+    [1.0, 10.0, 100.0],
+    [0.0, 0.02, 0.08],
+    [0.0, 2.0, 10.0]
+))
+
+tested = 0
+
+for a, b in product(candidates, repeat=2):
+    if a[1] == 0 and b[1] == 0:
+        continue
+
+    expected_values = reference([a, b])
+
+    for method in (original, revised):
+        actual = method([a, b])
+
+        assert all(
+            isclose(actual[key], float(value), rel_tol=1e-12)
+            for key, value in zip(keys, expected_values)
+        )
+
+    tested += 1
+
+print("Generated valid-input comparisons:", tested)
+print("Both implementations agree with rational reference: PASS")
+
+invalid = [
+    [(0.0, 1.0, 1.0)],
+    [(1.0, -1.0, 1.0)],
+    [(1.0, 1.0, -1.0)],
+    [(1.0, 0.0, 1.0)],
+    [(float("nan"), 1.0, 1.0)],
+    [(1.0, float("inf"), 1.0)],
+    [(1.0, 1.0, float("nan"))],
+    [(1e308, 1e308, 1.0)]
+]
+
+def rejected(method, values):
+    try:
+        method(values)
+    except (ValueError, OverflowError):
+        return True
+    return False
+
+for name, method in [
+    ("Original", original),
+    ("Revised", revised)
+]:
+    count = sum(rejected(method, case) for case in invalid)
+    print(name, "invalid cases rejected:", count, "/", len(invalid))
+
+    if name == "Revised":
+        assert count == len(invalid)
+
+assert (float("nan") < 0) is False
+
+extreme = [
+    (1e-200, 1e-200, 1e200),
+    (1.0, 1.0, 0.0)
+]
+
+exact_flux = float(reference(extreme)[1])
+computed_flux = revised(extreme)["advective_flux_g_per_day"]
+
+print("Extreme-scale exact-reference flux:", exact_flux)
+print("Extreme-scale revised floating flux:", computed_flux)
+print("Underflow limitation exposed:",
+      exact_flux > 0 and computed_flux == 0)
+
+reconstruction = load(8)
+
+audit = reconstruction["audit"]
+restore = reconstruction["restore"]
+
+working = scratch / "restore-target"
+snapshot = scratch / "restore-snapshot"
+
+working.mkdir()
+snapshot.mkdir()
+
+content = b"synthetic scientific recovery fixture"
+
+(snapshot / "test.txt").write_bytes(content)
+(working / "test.txt").write_bytes(b"deliberate corruption")
+
+trusted = {
+    "test.txt": hashlib.sha256(content).hexdigest()
+}
+
+assert audit(working, trusted) == {"test.txt": False}
+assert restore(working, snapshot, trusted) == {"test.txt": True}
+assert (working / "test.txt").read_bytes() == content
+
+print("Synthetic corruption detection and restoration: PASS")
+
+(working / "test.txt").write_bytes(b"damaged target")
+(snapshot / "test.txt").write_bytes(b"damaged snapshot")
+
+try:
+    restore(working, snapshot, trusted)
+except ValueError:
+    assert (working / "test.txt").read_bytes() == b"damaged target"
+else:
+    raise AssertionError("Unverified snapshot accepted")
+
+print("Unverified recovery source rejection: PASS")

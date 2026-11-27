@@ -1,0 +1,16 @@
+Groundwater reference quantities: PASS
+{
+  "discharge_m3_per_day": 10.0,
+  "advective_flux_g_per_day": 36.0,
+  "flux_weighted_concentration_mg_per_L": 3.6,
+  "area_mean_estimate_g_per_day": 60.0
+}
+Generated valid-input comparisons: 648
+Both implementations agree with rational reference: PASS
+Original invalid cases rejected: 4 / 8
+Revised invalid cases rejected: 8 / 8
+Extreme-scale exact-reference flux: 1e-200
+Extreme-scale revised floating flux: 0.0
+Underflow limitation exposed: True
+Synthetic corruption detection and restoration: PASS
+Unverified recovery source rejection: PASS

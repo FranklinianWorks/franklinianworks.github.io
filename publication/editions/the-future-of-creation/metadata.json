@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "slug": "the-future-of-creation",
+  "work_number": 6,
+  "title": "The Future of Creation",
+  "subtitle": "Generative Intelligence, Engineering, and Technological Possibility",
+  "author": "Franklin",
+  "version": "1.0",
+  "canonical_url": "https://franklinianworks.github.io/editions/the-future-of-creation/",
+  "license": "CC0-1.0",
+  "license_scope": "Original rights-controlled material; third-party material excluded.",
+  "research_authorship": {
+    "authorial_identity": "Franklin",
+    "research_model": "Independent human-directed research",
+    "ai_assistance": {
+      "system": "ChatGPT",
+      "provider": "OpenAI"
+    },
+    "independent_human_peer_review": "NOT_ESTABLISHED"
+  },
+  "mathematical_expressions": 401,
+  "tables": 59,
+  "embedded_images": 3,
+  "code_blocks": 2,
+  "computational_reproduction": "EXECUTED",
+  "qualification_scope": "The finite engineering searches and stipulated dimensional-corner checks reproduced successfully. These calculations do not constitute physical prototype qualification or fabrication approval.",
+  "provisional_unavailable_figures": [
+    1,
+    4,
+    5
+  ],
+  "claim_level_reconciliation": "PENDING",
+  "semantic_fidelity": "NOT_FULLY_VALIDATED",
+  "files": {
+    "figures/figure-2.json": {
+      "sha256": "f84ab95ae8a762fd1f21e21b4fcc97d27156984edcd7c41b2a61804725f5732e",
+      "bytes": 5823
+    },
+    "figures/figure-2.svg": {
+      "sha256": "59b9c34f57cd70b23f9478523fd5d2cd5d592ce38bf7b42f1a977b851480c319",
+      "bytes": 7784
+    },
+    "figures/figure-3.json": {
+      "sha256": "08b609d29f65e3d819d7a9641480b538529c4b603988389188c032bd4de33ce2",
+      "bytes": 588
+    },
+    "figures/figure-3.svg": {
+      "sha256": "ee8a48bf84590ab78abb254161424b603e766efacad07e0f3ad9fd0f7435ecec",
+      "bytes": 4291
+    },
+    "figures/figure-6.json": {
+      "sha256": "890b1a90b8b23d80dc44d6687fd25d03b4ab0cdd4fa02fcfe3135b847d1e80c1",
+      "bytes": 500
+    },
+    "figures/figure-6.svg": {
+      "sha256": "5ccac5022b153881f7606c135cb0b0cb772e97d440fcad373ee494805011c5d7",
+      "bytes": 4239
+    },
+    "index.html": {
+      "sha256": "4908f72d3b19909e8e8b8ff4504fb7957b1d56bafb288c758461b10a64c55042",
+      "bytes": 454340
+    },
+    "supplements/hollow-beam.py": {
+      "sha256": "f3e83d676c2c3daeba2af55445933bd7c0190098754b450d9f09fc73b292bcb1",
+      "bytes": 3470
+    },
+    "supplements/solid-beam.py": {
+      "sha256": "ee591a5f4647d534fa688892c790e5434afb88264405cd0bdb7e9a1de8f6179b",
+      "bytes": 2297
+    },
+    "supplements/VI-hollow-beam-results.txt": {
+      "sha256": "30dd753d3786e1ebf68a94037d606bf2993df84333c688a3afcf3e540af3c826",
+      "bytes": 1059
+    },
+    "supplements/VI-solid-beam-results.txt": {
+      "sha256": "0dc6098676c1ac3e729186068a2dcac4676c9487319a499328079520032de3d8",
+      "bytes": 845
+    },
+    "work.md": {
+      "sha256": "5599f8be616c206103574e312fe567c930b516792bd89f15611634fd2b701837",
+      "bytes": 228241
+    }
+  },
+  "work_id": "the-future-of-creation",
+  "edition": "1.0",
+  "language": "en",
+  "publication_type": "working paper",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "original_embedded_images": 3,
+  "figure_reconstructions": [
+    {
+      "figure": 2,
+      "image": "figures/figure-2.svg",
+      "numerical_specification": "figures/figure-2.json",
+      "provenance": "Section 6.4; initial 35 C, equilibrium 48.2 C, time constant 198 s. Display interval selected for reconstruction.",
+      "method": "ORIGINAL_PROGRAMMATIC_RECONSTRUCTION",
+      "original_graphic_redistributed": false,
+      "third_party_graphic_assets": false,
+      "license_intent": "CC0-1.0 where applicable to rights-controlled material",
+      "caption_mapping": "SOURCE_ASSOCIATION_PASS",
+      "visual_review": "NOT_RECORDED"
+    },
+    {
+      "figure": 3,
+      "image": "figures/figure-3.svg",
+      "numerical_specification": "figures/figure-3.json",
+      "provenance": "Section 9; reproduced rectangular beam search. 600 N excluded because bounded feasibility is absent.",
+      "method": "ORIGINAL_PROGRAMMATIC_RECONSTRUCTION",
+      "original_graphic_redistributed": false,
+      "third_party_graphic_assets": false,
+      "license_intent": "CC0-1.0 where applicable to rights-controlled material",
+      "caption_mapping": "SOURCE_ASSOCIATION_PASS",
+      "visual_review": "NOT_RECORDED"
+    },
+    {
+      "figure": 6,
+      "image": "figures/figure-6.svg",
+      "numerical_specification": "figures/figure-6.json",
+      "provenance": "Section 16; reproduced solid and hollow beam enumeration.",
+      "method": "ORIGINAL_PROGRAMMATIC_RECONSTRUCTION",
+      "original_graphic_redistributed": false,
+      "third_party_graphic_assets": false,
+      "license_intent": "CC0-1.0 where applicable to rights-controlled material",
+      "caption_mapping": "SOURCE_ASSOCIATION_PASS",
+      "visual_review": "NOT_RECORDED"
+    }
+  ],
+  "type": "Scientific working paper",
+  "peer_review": "NOT_ESTABLISHED",
+  "rendering_method": "Pandoc HTML5 and MathML",
+  "complete_bibliographic_verification": false,
+  "rights_scope": "Original rights-controlled material; third-party material excluded.",
+  "figures": 3
+}

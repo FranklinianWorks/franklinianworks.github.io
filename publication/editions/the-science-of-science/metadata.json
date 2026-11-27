@@ -1,0 +1,187 @@
+{
+  "schema": 1,
+  "slug": "the-science-of-science",
+  "work_number": 2,
+  "title": "The Science of Science",
+  "subtitle": "Discovery, Evidence, and the Development of Scientific Capability",
+  "author": "Franklin",
+  "version": "1.0",
+  "canonical_url": "https://franklinianworks.github.io/editions/the-science-of-science/",
+  "license": "CC0-1.0",
+  "license_scope": "Original rights-controlled material; third-party material excluded.",
+  "research_authorship": {
+    "authorial_identity": "Franklin",
+    "research_model": "Independent human-directed research",
+    "ai_assistance": {
+      "system": "ChatGPT",
+      "provider": "OpenAI"
+    },
+    "independent_human_peer_review": "NOT_ESTABLISHED"
+  },
+  "mathematical_expressions": 358,
+  "tables": 27,
+  "embedded_images": 6,
+  "code_blocks": 1,
+  "computational_reproduction": "EXECUTED",
+  "qualification_scope": "The exact rational investigation reproduced all twelve specified reliability and budget comparisons. The hypotheses, priors, error model and costs are stipulated.",
+  "provisional_unavailable_figures": [
+    1,
+    3,
+    7,
+    10
+  ],
+  "claim_level_reconciliation": "PENDING",
+  "semantic_fidelity": "NOT_FULLY_VALIDATED",
+  "files": {
+    "figures/figure-2.json": {
+      "sha256": "42ee212785e4c45868a97931afb9157f9eaaea056d04571e9f497f76b9b453e1",
+      "bytes": 6440
+    },
+    "figures/figure-2.svg": {
+      "sha256": "fdeee56cfe3eea96cb32cba085a047bce7e86e26baf7f609dd1f6d7886219446",
+      "bytes": 7018
+    },
+    "figures/figure-4.json": {
+      "sha256": "df17f339f3a0485db3ce72f34f5e92a6cdc706eb2c1211b0b2c2600842937db0",
+      "bytes": 559
+    },
+    "figures/figure-4.svg": {
+      "sha256": "a2a2a979676f4568106cdf7cad1acf9e6ef50d1936f6e13e87818b89c5294255",
+      "bytes": 4000
+    },
+    "figures/figure-5.json": {
+      "sha256": "8eb25ff917a89437fc479a02e160632a914e5463470d668fe928972f774fd9bf",
+      "bytes": 14040
+    },
+    "figures/figure-5.svg": {
+      "sha256": "9c84914d0d3bbb19b4fa578a9f8753f8b741aa3a6cd8ac20f040a472bdddf4c9",
+      "bytes": 12688
+    },
+    "figures/figure-6.json": {
+      "sha256": "1c0a464cbacc9aa906068473399d46b0f4f982958abf5feb51de5ac2e5a1ff8a",
+      "bytes": 556
+    },
+    "figures/figure-6.svg": {
+      "sha256": "7eba70e716ed8a12f06ec22c269e62586229deab5376b125d9f331b3af70b1d5",
+      "bytes": 3710
+    },
+    "figures/figure-8.json": {
+      "sha256": "1a5360734dd19e609f428f9b4a53eb018da6bd51b898e05586440400192fbced",
+      "bytes": 3976
+    },
+    "figures/figure-8.svg": {
+      "sha256": "2f50870bcd6f726d610b67105e81fc440449897f46c1fb4781f7eb60f4a7fca0",
+      "bytes": 5267
+    },
+    "figures/figure-9.json": {
+      "sha256": "59b243904177b245315c37aceb6cbb225b310e03a2414034fd1ff8684e18a0d8",
+      "bytes": 550
+    },
+    "figures/figure-9.svg": {
+      "sha256": "74093542561d86790eb3fe27b4d20e673d6b225c6314221a8c0b62c80b0beeae",
+      "bytes": 4420
+    },
+    "index.html": {
+      "sha256": "f692143a815185672fd4890b062819f76f50261786bb22d22af5292ac4a60405",
+      "bytes": 330953
+    },
+    "supplements/adaptive-investigation.py": {
+      "sha256": "3183512ec2dcff14c705cb398eb20bf7b78f384064ae446c83a9caf2631dd9bf",
+      "bytes": 2572
+    },
+    "supplements/II-investigation-results.txt": {
+      "sha256": "7dffbbdb3d18a64708efa2d6a60765d0836e345cd536e207823933dbdea42221",
+      "bytes": 1284
+    },
+    "work.md": {
+      "sha256": "af82c56c3815c6df97180bc1dc036f291bb355ea4f93c9ddd897ee68c9940d9c",
+      "bytes": 162512
+    }
+  },
+  "work_id": "the-science-of-science",
+  "edition": "1.0",
+  "language": "en",
+  "publication_type": "working paper",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "original_embedded_images": 6,
+  "figure_reconstructions": [
+    {
+      "figure": 2,
+      "image": "figures/figure-2.svg",
+      "numerical_specification": "figures/figure-2.json",
+      "provenance": "Section 2.4; random standard deviation 1, shared standard deviation 0.5. Display range selected for reconstruction.",
+      "method": "ORIGINAL_PROGRAMMATIC_RECONSTRUCTION",
+      "original_graphic_redistributed": false,
+      "third_party_graphic_assets": false,
+      "license_intent": "CC0-1.0 where applicable to rights-controlled material",
+      "caption_mapping": "SOURCE_ASSOCIATION_PASS",
+      "visual_review": "NOT_RECORDED"
+    },
+    {
+      "figure": 4,
+      "image": "figures/figure-4.svg",
+      "numerical_specification": "figures/figure-4.json",
+      "provenance": "Section 5.3; hypothetical substrate counts and means.",
+      "method": "ORIGINAL_PROGRAMMATIC_RECONSTRUCTION",
+      "original_graphic_redistributed": false,
+      "third_party_graphic_assets": false,
+      "license_intent": "CC0-1.0 where applicable to rights-controlled material",
+      "caption_mapping": "SOURCE_ASSOCIATION_PASS",
+      "visual_review": "NOT_RECORDED"
+    },
+    {
+      "figure": 5,
+      "image": "figures/figure-5.svg",
+      "numerical_specification": "figures/figure-5.json",
+      "provenance": "Section 7.3; three stipulated functions. Plot range [-2, 2] selected for reconstruction.",
+      "method": "ORIGINAL_PROGRAMMATIC_RECONSTRUCTION",
+      "original_graphic_redistributed": false,
+      "third_party_graphic_assets": false,
+      "license_intent": "CC0-1.0 where applicable to rights-controlled material",
+      "caption_mapping": "SOURCE_ASSOCIATION_PASS",
+      "visual_review": "NOT_RECORDED"
+    },
+    {
+      "figure": 6,
+      "image": "figures/figure-6.svg",
+      "numerical_specification": "figures/figure-6.json",
+      "provenance": "Section 8.5; four equally probable hypotheses and costs 4, 1, 1.",
+      "method": "ORIGINAL_PROGRAMMATIC_RECONSTRUCTION",
+      "original_graphic_redistributed": false,
+      "third_party_graphic_assets": false,
+      "license_intent": "CC0-1.0 where applicable to rights-controlled material",
+      "caption_mapping": "SOURCE_ASSOCIATION_PASS",
+      "visual_review": "NOT_RECORDED"
+    },
+    {
+      "figure": 8,
+      "image": "figures/figure-8.svg",
+      "numerical_specification": "figures/figure-8.json",
+      "provenance": "Section 12.3; ten equal-variance observations, common pairwise correlation.",
+      "method": "ORIGINAL_PROGRAMMATIC_RECONSTRUCTION",
+      "original_graphic_redistributed": false,
+      "third_party_graphic_assets": false,
+      "license_intent": "CC0-1.0 where applicable to rights-controlled material",
+      "caption_mapping": "SOURCE_ASSOCIATION_PASS",
+      "visual_review": "NOT_RECORDED"
+    },
+    {
+      "figure": 9,
+      "image": "figures/figure-9.svg",
+      "numerical_specification": "figures/figure-9.json",
+      "provenance": "Section 17.4; reproduced enumeration at reliability 0.90.",
+      "method": "ORIGINAL_PROGRAMMATIC_RECONSTRUCTION",
+      "original_graphic_redistributed": false,
+      "third_party_graphic_assets": false,
+      "license_intent": "CC0-1.0 where applicable to rights-controlled material",
+      "caption_mapping": "SOURCE_ASSOCIATION_PASS",
+      "visual_review": "NOT_RECORDED"
+    }
+  ],
+  "type": "Scientific working paper",
+  "peer_review": "NOT_ESTABLISHED",
+  "rendering_method": "Pandoc HTML5 and MathML",
+  "complete_bibliographic_verification": false,
+  "rights_scope": "Original rights-controlled material; third-party material excluded.",
+  "figures": 6
+}

@@ -1,0 +1,49 @@
+Load: 30
+Solid feasible: 200
+Selected: (4, 11, None)
+Mass: 11.88
+Stress: 40.61078622482131
+Deflection: 0.38566748551587193
+Hollow feasible: 669
+Selected: (5, 11, 1)
+Mass: 7.56
+Stress: 50.367684093885366
+Deflection: 0.4783255849371829
+Load: 60
+Solid feasible: 161
+Selected: (4, 13, None)
+Mass: 14.04
+Stress: 57.82277960526316
+Deflection: 0.4633235545293522
+Hollow feasible: 542
+Selected: (6, 14, 1)
+Mass: 9.72
+Stress: 59.63400278983422
+Deflection: 0.4432107230756909
+Load: 90
+Solid feasible: 136
+Selected: (4, 16, None)
+Mass: 17.28
+Stress: 56.9240759325007
+Deflection: 0.3695168836903648
+Hollow feasible: 437
+Selected: (8, 16, 1)
+Mass: 11.88
+Stress: 59.6575205226905
+Deflection: 0.3872607628866634
+Load: 120
+Solid feasible: 113
+Selected: (6, 15, None)
+Mass: 24.3
+Stress: 56.67363542480038
+Deflection: 0.3927486862425529
+Hollow feasible: 351
+Selected: (12, 16, 1)
+Mass: 14.04
+Stress: 59.551224983774176
+Deflection: 0.38657075614264313
+Load: 600
+Solid feasible: 0
+Selected: None
+Hollow feasible: 0
+Selected: None
